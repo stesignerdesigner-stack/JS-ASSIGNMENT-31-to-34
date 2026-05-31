@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CHAPTER 31 TO 34</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: #fff;
+        padding: 40px;
+        line-height: 1.8;
+      }
+
+      h1 {
+        background: linear-gradient(135deg, #3b82f6, #06b6d4);
+        color: white;
+        padding: 15px 25px;
+        border-radius: 12px;
+        margin: 30px 0 15px;
+        font-size: 1.5rem;
+        font-weight: 600;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        transition: 0.3s;
+      }
+
+      h1:hover {
+        transform: translateY(-3px);
+      }
+
+      body {
+        counter-reset: task;
+      }
+
+      br {
+        margin-bottom: 10px;
+      }
+
+      .output-container {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 20px;
+        }
+
+        h1 {
+          font-size: 1.2rem;
+          padding: 12px 18px;
+        }
+      }
+
+      .bill {
+        width: 700px;
+        margin: 50px auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        border: 1px solid #dcdcdc;
+      }
+
+      .bill-header {
+        background: linear-gradient(135deg, #009245, #00b050);
+        color: white;
+        padding: 25px;
+        text-align: center;
+      }
+
+      .bill-header h2 {
+        font-size: 34px;
+        margin-bottom: 5px;
+        letter-spacing: 2px;
+      }
+
+      .bill-header p {
+        opacity: 0.9;
+        font-size: 14px;
+      }
+
+      .bill-body {
+        padding: 30px;
+      }
+
+      .bill-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 0;
+        border-bottom: 1px solid #eaeaea;
+      }
+
+      .bill-row .title {
+        font-weight: 600;
+        color: #555;
+      }
+
+      .bill-row .value {
+        font-weight: bold;
+        color: #111;
+      }
+
+      .amount-section {
+        margin-top: 25px;
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 12px;
+      }
+
+      .amount-section .bill-row {
+        border-bottom: 1px dashed #ccc;
+      }
+
+      .amount-section .bill-row:last-child {
+        border-bottom: none;
+      }
+
+      .grand-total {
+        margin-top: 25px;
+        background: linear-gradient(135deg, #009245, #00b050);
+        color: white;
+        padding: 25px;
+        border-radius: 15px;
+        text-align: center;
+      }
+
+      .grand-total h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+
+      .grand-total h1 {
+        background: none;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+        color: white;
+        font-size: 40px;
+      }
+
+      .bill-footer {
+        margin-top: 25px;
+        text-align: center;
+        color: #777;
+        font-size: 13px;
+        border-top: 1px solid #eee;
+        padding-top: 15px;
+      }
+
+      @media (max-width: 768px) {
+        .bill {
+          width: 100%;
+        }
+
+        .bill-row {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 5px;
+        }
+
+        .grand-total h1 {
+          font-size: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <script src="script.js"></script>
+  </body>
+</html>
